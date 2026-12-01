@@ -979,6 +979,13 @@ URL patterns, the `schema.org/Person` microdata on a player's profile, and
 the site's own table class names. See
 [No JSON-LD anywhere on this site](#no-json-ld-anywhere-on-this-site).
 
+### Is there a Transfermarkt scraper API?
+
+No hosted API: this is a command-line tool you run yourself, and one command
+writes the rows to JSON or CSV with a `.meta.json` file beside them that
+records whether the run completed. To run it on a schedule, put the
+[Quick start](#quick-start) command in cron or a CI job.
+
 ### Is it legal to scrape transfermarkt.com?
 
 This is not legal advice. Scraping public pages is permitted in many
